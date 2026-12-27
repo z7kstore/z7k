@@ -1,54 +1,48 @@
-# Z7K Store — Nội dung marketing
+# Z7K — bài đăng (giọng tự nhiên)
 
-## 1. Bài Facebook (nhóm Free Fire VN — iOS)
+## Bài ngắn (đăng nhiều nhóm)
 
-> 🔥 Z7K STORE — Custom Free Fire VN cho iPhone theo đúng ý anh (KHÔNG cần jailbreak)
+> Custom FF VN cho iOS đây ae
+> Nhẹ tâm 20k — bám đầu + nhẹ tâm + lia 30k
+> Chỉnh theo cảm giác của từng người, vô test chưa ưng thì chỉnh lại
+> Không cần jb, cài xong chơi luôn
+> Ae nào cần ib Zalo 0395 390 596 nha
+
+## Bài dài (nhóm FF VN)
+
+> Mấy ông chơi FF VN trên iPhone mà cảm giác kéo tâm cứ sai sai, aim không bám đầu thì thử bên tôi xem.
 >
-> Bạn muốn cảm giác thế nào? Nhẹ tâm? Bám đầu? Lia? Hay combo cả ba?
-> Z7K nhận custom riêng cho từng khách:
-> ✅ Nhẹ tâm — kéo tâm nhẹ, vào tâm đều tay
-> ✅ Bám đầu — tăng độ bám mục tiêu khi kéo lên đầu
-> ✅ Lia — lia nhanh, dừng chuẩn, không trượt
-> ✅ Giảm lag, ổn định khung hình khi combat
+> Z7K nhận chỉnh cấu hình riêng cho từng máy, theo lối chơi của từng người:
+> - Nhẹ tâm: kéo tâm nhẹ, vào tâm đều tay
+> - Bám đầu: kéo lên đầu bám hơn
+> - Lia: lia nhanh, dừng chuẩn
+> - Ổn định FPS lúc combat
 >
-> 💥 Gói Cơ Bản: 20k — Nhẹ tâm + Bám đầu
-> 💥 Gói Chuyên Nghiệp: 30k — Bám đầu + Nhẹ tâm + Lia + tinh chỉnh nâng cao
-> 🏢 Gói Team/Doanh Nghiệp: nhận cho shop, streamer, team nhiều máy
+> Giá: 20k gói nhẹ tâm + bám đầu | 30k gói đủ bám đầu + nhẹ tâm + lia, chỉnh thêm súng/khoảng cách theo ý
 >
-> 🔁 Chỉnh tới khi ưng mới bàn giao — bảo hành chỉnh lại miễn phí
-> 👉 Nhắn Zalo 0395 390 596 hoặc xem tại: https://z7kstore.github.io/z7k/
->
-> #FreeFireVN #Z7K #Tryhard #CustomFF
+> Làm xong gửi file, vô test chưa ưng tôi chỉnh lại tới khi ưng. Không jailbreak, không đụng vô game.
+> Team hay shop nhiều máy thì ib báo giá riêng.
+> Zalo: 0395 390 596
+> Web: https://z7kstore.github.io/z7k/
 
-## 2. Bài Facebook (dạng ngắn — đăng nhanh nhiều nhóm)
+## TikTok
 
-> Dịch vụ custom FF VN cho iOS — Z7K Store.
-> Nhẹ tâm 20k | Bám đầu + Nhẹ tâm + Lia 30k.
-> Chỉnh theo đúng lối chơi, test tới khi ưng, không jailbreak.
-> Inbox Zalo 0395 390 596 👉 https://z7kstore.github.io/z7k/
+- Quay màn hình FF VN, chữ: “iPhone không jb mà kéo tâm nhạy hơn?”
+- Quay lúc cài hồ sơ trong Cài đặt
+- Test kéo tâm / aim M1887 — chữ: “nhẹ tâm, bám đầu, lia — muốn sao chỉnh vậy”
+- Chữ cuối: “20k / 30k — Zalo 0395 390 596”
+- Caption: `custom ff vn cho ios, ae cần ib #freefire #freefirevn`
 
-## 3. TikTok (script 20–30 giây)
+## Chat Zalo
 
-- 0–3s: quay màn hình FF VN, chữ to: “iPhone không jailbreak mà chơi FF VN nhạy hơn?”
-- 3–8s: quay cài hồ sơ trong Cài đặt → Đã cài đặt.
-- 8–16s: test kéo tâm + aim M1887 — chữ: “Nhẹ tâm · Bám đầu · Lia — custom theo ý bạn”.
-- 16–22s: chữ: “Gói 20k / 30k — chỉnh tới khi ưng”.
-- 22–28s: chữ: “Zalo 0395 390 596 — link ở bio”
-- Caption: `Custom FF VN iOS theo yêu cầu — Z7K Store. #freefire #freefirevn #z7k #tryhard #iphone`
+Khách: “cho xin file”
+→ “Dạ anh muốn chơi cảm giác nào ạ? Nhẹ tâm + bám đầu thì 20k, còn lia + chỉnh thêm theo ý thì 30k. Anh tả cảm giác muốn hoặc gửi clip em làm riêng cho máy anh.”
 
-## 4. Script Zalo bán hàng
+Khách: “sao đắt hơn file free”
+→ “File free ai cũng một bản á anh. Bên em làm theo cảm giác của anh, test chưa ưng em chỉnh lại, có gì cứ nhắn em.”
 
-**Khách:** “Cho xin file”
-→ “Dạ anh/chị muốn custom theo lối chơi nào ạ? Bên em có gói 20k (nhẹ tâm + bám đầu) và gói 30k (bám đầu + nhẹ tâm + lia + tinh chỉnh nâng cao). Anh/chị tả cảm giác muốn hoặc gửi clip để em làm riêng cho máy anh/chị.”
+Khách trả tiền xong:
+→ “Ok anh, em làm file riêng cho máy anh xong gửi liền. Cài vô test rồi cho em biết cảm giác, chưa ưng em chỉnh tiếp nha.”
 
-**Khách hỏi giá:**
-→ “Gói Cơ Bản 20k, gói Chuyên Nghiệp 30k. Giá theo máy, không phát sinh. Chỉnh tới khi ưng, bảo hành chỉnh lại miễn phí ạ.”
-
-**Khách chưa biết chọn gói nào:**
-→ “Anh/chị mới chơi hoặc chỉ cần kéo tâm với bám đầu thì gói 20k là đủ. Muốn lia nhanh, cảm giác toàn diện thì lên gói 30k, chênh có 10k mà full combo ạ.”
-
-**Khách thanh toán xong:**
-→ “Dạ em nhận rồi ạ. Em lên cấu hình riêng cho máy anh/chị và gửi file kèm hướng dẫn cài. Anh/chị test rồi cho em cảm nhận, chưa ưng em chỉnh tiếp tới khi ưng ạ.”
-
-**Khách team/shop:**
-→ “Bên em nhận custom cho team/shop không giới hạn máy, cấu hình riêng từng người, có ưu tiên hỗ trợ và cập nhật định kỳ. Anh/chị cho em số lượng máy để em báo giá ạ.”
+Khách hỏi team/shop:
+→ “Team nhiều máy hả anh? Em nh���n chỉnh riêng từng máy, anh cho em số lượng để em báo giá nha.”
