@@ -21,7 +21,7 @@
 > ✅ HUD nổi FPS / nhiệt độ pin / RAM
 > ✅ AutoClick nút Keo (Gloo Wall) không cần root
 > ✅ Kiểm tra cảm ứng đa điểm, đo độ trễ
-> 👉 Tải APK: https://github.com/binem123/h4x-touch-ffvn/releases/latest/download/H4X_Touch_FFVN_v1.0.0.apk
+> 👉 Tải APK: https://github.com/binem123/h4x-touch-ffvn/releases/download/v1.0.0-build.181/H4X_Touch_FFVN_v1.0.0.apk
 > Chi tiết: https://binem123.github.io/h4x-store/
 
 ## 3. TikTok (script 20–30 giây)
