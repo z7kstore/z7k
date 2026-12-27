@@ -14,6 +14,6 @@ Mở `index.html`, tìm khối `const SHOP = { ... }` trong `<script>` ở cuố
 
 ## Deploy
 
-GitHub Pages từ nhánh `main`, thư mục gốc: https://binem123.github.io/z7k/
+GitHub Pages từ nhánh `main`, thư mục gốc: https://z7kstore.github.io/z7k/
 
 Sau khi sửa: `git add -A && git commit -m "update" && git push` — Pages tự build lại sau ~1 phút.

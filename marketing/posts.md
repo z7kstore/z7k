@@ -16,7 +16,7 @@
 > 🏢 Gói Team/Doanh Nghiệp: nhận cho shop, streamer, team nhiều máy
 >
 > 🔁 Chỉnh tới khi ưng mới bàn giao — bảo hành chỉnh lại miễn phí
-> 👉 Nhắn Zalo 0395 390 596 hoặc xem tại: https://binem123.github.io/z7k/
+> 👉 Nhắn Zalo 0395 390 596 hoặc xem tại: https://z7kstore.github.io/z7k/
 >
 > #FreeFireVN #Z7K #Tryhard #CustomFF
 
@@ -25,7 +25,7 @@
 > Dịch vụ custom FF VN cho iOS — Z7K Store.
 > Nhẹ tâm 20k | Bám đầu + Nhẹ tâm + Lia 30k.
 > Chỉnh theo đúng lối chơi, test tới khi ưng, không jailbreak.
-> Inbox Zalo 0395 390 596 👉 https://binem123.github.io/z7k/
+> Inbox Zalo 0395 390 596 👉 https://z7kstore.github.io/z7k/
 
 ## 3. TikTok (script 20–30 giây)
 
