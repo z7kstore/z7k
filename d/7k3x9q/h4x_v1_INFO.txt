@@ -1,0 +1,37 @@
+h4x_v1 — 20X Edition
+Không còn chữ China / DPI / Oreki trong tên hiển thị — chỉ có h4x_v1.
+
+== Thông số ==
+mobileconfig : 11 payload
+  Switch keys : 120 -> 2400 (20x)
+  Free Fire   : 126 -> 2520 (20x)
+  Touch keys  : 7 -> 140 (20x)
+  Tổng key    : 5060 (20x)
+Punctuation  : 144 -> 2880 entry (20x)
+Voice Control: 28 -> 560 lệnh (20x)
+
+== Chứng chỉ h4x_v1 Root CA ==
+subject=C=VN, O=h4x_v1, OU=h4x_v1, CN=h4x_v1 Root CA
+issuer=C=VN, O=h4x_v1, OU=h4x_v1, CN=h4x_v1 Root CA
+notBefore=Dec 23 21:52:49 2026 GMT
+notAfter=Dec 10 21:52:49 2076 GMT
+sha256 Fingerprint=29:BC:C1:35:7C:24:DE:3C:98:2D:B6:E4:50:8F:53:46:2D:55:CA:E5:1F:17:66:28:21:E4:A4:A5:03:8E:FE:EF
+
+== File & SHA-256 ==
+h4x_v1.crt | 1972 bytes | 2a82d10b9367957d6efe0b7e50f3bac9e883b7fd39ec9a83eee0c2970459d4b7
+h4x_v1.mobileconfig | 363438 bytes | faf5c9624b51a4d9fe3724ee6ce0f4c1cce65ba5c7224c585b9f99f70a30ff8f
+h4x_v1.accessibilityPunctuationGroup | 788334 bytes | b08b47d413879f16bbf99dc7971dc4b0e2e3ab6d85a0b54aee64360655a06ec7
+h4x_v1.voicecontrolcommands | 1020770 bytes | 6fdc4586c170d6a4be3a6519569543f2056f168d7d5aa6175ac4201c52e0b0c4
+
+== Cách cài ==
+1. Gỡ H4X.mobileconfig cũ nếu còn (Settings > General > VPN & Device Management).
+2. Mở h4x_v1.mobileconfig để cài profile mới (kiểm tra tên hiển thị: h4x_v1).
+3. Nếu cần trust TLS: Settings > General > About > Certificate Trust Settings > bật h4x_v1 Root CA.
+4. Cài h4x_v1.crt nếu muốn cài chứng chỉ riêng.
+5. Mở file .accessibilityPunctuationGroup / .voicecontrolcommands để import vào Cài đặt > Trợ năng.
+6. Bật Voice Control và chọn nhóm dấu câu h4x_v1.
+7. Liên hệ Zalo: 0395 390 596 — https://zalo.me/0395390596
+
+== Lưu ý ==
+- Đây là profile cấu hình trên iOS; các khóa không được iOS đọc sẽ được bỏ qua an toàn.
+- File lớn hơn bản cũ 20 lần về số khóa/lệnh/entry theo yêu cầu; nếu máy chậm khi import Voice Control, dùng bản cũ song song để so sánh.
