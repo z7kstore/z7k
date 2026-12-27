@@ -1,4 +1,4 @@
-# H4X Store
+# Z7K Store
 
 Landing page bán tool/config H4X (Free Fire VN + Vanta Client).
 
@@ -14,6 +14,6 @@ Mở `index.html`, tìm khối `const SHOP = { ... }` trong `<script>` ở cuố
 
 ## Deploy
 
-GitHub Pages từ nhánh `main`, thư mục gốc: https://binem123.github.io/h4x-store/
+GitHub Pages từ nhánh `main`, thư mục gốc: https://binem123.github.io/z7k/
 
 Sau khi sửa: `git add -A && git commit -m "update" && git push` — Pages tự build lại sau ~1 phút.

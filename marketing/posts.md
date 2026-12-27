@@ -1,4 +1,4 @@
-# H4X Store — Nội dung marketing
+# Z7K Store — Nội dung marketing
 
 ## 1. Bài Facebook (nhóm Free Fire VN)
 
@@ -11,7 +11,7 @@
 > • Cài 1 phút, không jailbreak, gỡ dễ
 >
 > 💰 49k (giá gốc 99k) — Combo với Vanta Client Minecraft chỉ 119k
-> 👉 Nhắn Zalo 0395 390 596 hoặc xem tại: https://binem123.github.io/h4x-store/
+> 👉 Nhắn Zalo 0395 390 596 hoặc xem tại: https://binem123.github.io/z7k/
 >
 > #FreeFireVN #H4X #Tryhard
 
@@ -23,7 +23,7 @@
 > ✅ AutoClick nút Keo (Gloo Wall), không cần root
 > ✅ Kiểm tra cảm ứng đa điểm, đo độ trễ
 > 👉 Tải APK: https://github.com/binem123/h4x-touch-ffvn/releases/download/v1.0.0-build.181/H4X_Touch_FFVN_v1.0.0.apk
-> Chi tiết: https://binem123.github.io/h4x-store/
+> Chi tiết: https://binem123.github.io/z7k/
 
 ## 3. TikTok (script 20–30 giây)
 
