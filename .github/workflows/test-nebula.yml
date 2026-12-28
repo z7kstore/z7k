@@ -1,0 +1,27 @@
+name: Test Nebula APK on Android 9
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download APK
+        run: curl -L -o nebula.apk https://z7kstore.github.io/z7k/d/nebula/Nebula_Touch_1.3.3_android9.apk && ls -l nebula.apk
+      - name: Install and test on Android 9
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 28
+          target: google_apis
+          arch: arm64-v8a
+          profile: pixel
+          disable-animations: false
+          script: |
+            adb install -r nebula.apk || true
+            adb logcat -c
+            adb shell monkey -p com.nebula.hnx -c android.intent.category.LAUNCHER 1 || true
+            sleep 12
+            echo '=== PROCESS ==='
+            adb shell ps -A | grep nebula || true
+            echo '=== LOGCAT ==='
+            adb logcat -d -v time | grep -E "AndroidRuntime|FATAL|com.nebula.hnx|ActivityTaskManager|ActivityManager.*nebula" | tail -120
