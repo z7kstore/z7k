@@ -15,7 +15,7 @@ jobs:
       - name: Install and test on Android 9
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 28
+          api-level: 34
           target: google_apis
           arch: x86_64
           profile: pixel
