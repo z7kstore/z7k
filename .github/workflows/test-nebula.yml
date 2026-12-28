@@ -3,9 +3,13 @@ on:
   workflow_dispatch:
 jobs:
   test:
-    runs-on: macos-14
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666"' | sudo tee /etc/udev/rules.d/99-android-emulator.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger
       - name: Download APK
         run: curl -L -o nebula.apk https://z7kstore.github.io/z7k/d/nebula/Nebula_Touch_1.3.3_android9.apk && ls -l nebula.apk
       - name: Install and test on Android 9
@@ -13,7 +17,7 @@ jobs:
         with:
           api-level: 28
           target: google_apis
-          arch: arm64-v8a
+          arch: x86_64
           profile: pixel
           disable-animations: false
           script: |
@@ -24,4 +28,4 @@ jobs:
             echo '=== PROCESS ==='
             adb shell ps -A | grep nebula || true
             echo '=== LOGCAT ==='
-            adb logcat -d -v time | grep -E "AndroidRuntime|FATAL|com.nebula.hnx|ActivityTaskManager|ActivityManager.*nebula" | tail -120
+            adb logcat -d -v time | grep -E "AndroidRuntime|FATAL|com.nebula.hnx|ActivityTaskManager|ActivityManager.*nebula" | tail -160
