@@ -1,9 +1,10 @@
-name: Test Nebula APK on Android 9
+name: Test Nebula APK on Android 9 arm64
 on:
   workflow_dispatch:
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Enable KVM
@@ -15,17 +16,18 @@ jobs:
       - name: Install and test on Android 9
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 34
-          target: google_apis
-          arch: x86_64
+          api-level: 28
+          target: default
+          arch: arm64-v8a
           profile: pixel
+          emulator-boot-timeout: 1500
           disable-animations: false
           script: |
             adb install -r nebula.apk || true
             adb logcat -c
             adb shell monkey -p com.nebula.hnx -c android.intent.category.LAUNCHER 1 || true
-            sleep 12
+            sleep 20
             echo '=== PROCESS ==='
             adb shell ps -A | grep nebula || true
             echo '=== LOGCAT ==='
-            adb logcat -d -v time | grep -E "AndroidRuntime|FATAL|com.nebula.hnx|ActivityTaskManager|ActivityManager.*nebula" | tail -160
+            adb logcat -d -v time | grep -E "AndroidRuntime|FATAL|com.nebula.hnx|ActivityTaskManager|ActivityManager.*nebula|NoClassDefFoundError|NoSuchMethodError|VerifyError" | tail -200
